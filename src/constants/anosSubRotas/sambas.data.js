@@ -109,7 +109,7 @@ Entre os anos de 1987 e 1988, sucedeu-se um incidente curioso que seria referenc
                 No Suvaco do Senhor </br>
 
     `,
-
+    },
    "1989": {
         titulo: "Desfile 1989, Ano 04 - Samba",
         nomeSamba: "SUVACO É MEU NINHO",
@@ -155,7 +155,6 @@ Joga o bispo no xadrez”</i>
     `,
     },
 
-    },
     "1992": {
         titulo: "Desfile 1992, Ano 07 - Samba",
         nomeSamba: "PALMAS PARA BATERIA DO SUVACO",
