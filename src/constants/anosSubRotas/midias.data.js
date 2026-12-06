@@ -43,6 +43,19 @@ export const midiaPorAno = {
             },
         ],
     },
+
+    "1989": {
+        titulo: "Desfile 1988, Ano 04 - Mídia",
+        texto: "Em matéria jornalística, o desfile de 1989 foi noticiado traçando paralelos com o bloco Simpatia é Quase Amor devido às proximidades em que surgiram: o Simpatia, oriundo do bairro de Ipanema, desfilou pela primeira vez em 1985, enquanto o Suvaco do Cristo, do Jardim Botânico, no ano seguinte. Com um público expressivo, comemorações pacíficas e sambas de cunho político cantados em tom de ironia, os dois blocos com suas alegrias características da população carioca, animaram a folia das ruas naquele ano marcado pela primeira vez de eleição presidencial em 30 anos.",
+        secoes: [
+            {
+                titulo: "NA MÍDIA",
+                imagens: [
+                    "1989 JB Cidade Tim Lopes.jpg",
+                ],
+            },
+        ],
+    },
     
     "1992": {
         titulo: "Desfile 1992, Ano 07 - Mídia",

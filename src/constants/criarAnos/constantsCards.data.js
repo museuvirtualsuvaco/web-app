@@ -155,6 +155,46 @@ export const constantsCardsData = [
         ]
     },
     {
+        ano: "1989",
+        cards: [
+            {
+                title: 'Samba',
+                description: "Como outros sambas do bloco da década de 1980, “República dos Vira-latas” faz uma sátira da realidade social-política do Brasil no cenário pós-redemocratização após 21 anos após ditadura militar no país...",
+                src: "1989 republica dos vira-latas.jpg",
+                firstColor: "#00BE1D",
+                secondColor: "#00DE21",
+                link: '/1989/samba'
+            },
+
+            {
+                title: 'Camiseta',
+                description: "  A camiseta de 1989 foi criada, pelo segundo ano consecutivo pelo mesmo artista, Pojucan. A nova arte traz da camiseta de 1988 a moldura azul e verde e a disposição do nome do bloco acima e abaixo da moldura...",
+                src: "1989 Pojucan (1).jpg",
+                firstColor: "#009DFF",
+                secondColor: "#00BEB5",
+                link: '/1989/camiseta'
+            },
+
+            {
+                title: 'Desfile',
+                description: " O desfile iniciou-se às 18:30 na esquina da Rua Faro, seguindo um trajeto bastante conhecido pelos integrantes do Suvaco e os foliões que acompanham o bloco: partindo do famoso Bar Jóia, localizado na Rua Jardim Botânico...",
+                src: "1989 ensaio 2.jpg",
+                firstColor: "#E300C5",
+                secondColor: "#A700C8",
+                link: '/1989/desfile'
+            },
+            {
+                title: 'Suvaco na mídia',
+                description: "Em matéria jornalística, o desfile de 1989 foi noticiado traçando paralelos com o bloco Simpatia é Quase Amor devido às proximidades em que surgiram: o Simpatia, oriundo do bairro de Ipanema",
+                src: "1989 JB Cidade Tim Lopes.jpg",
+                firstColor: "#DBBB00",
+                secondColor: "#FF9A27",
+                link: '/1989/midia'
+            },
+
+        ]
+    },
+    {
         ano: "1992",
         cards: [
             {
