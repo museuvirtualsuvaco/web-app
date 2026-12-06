@@ -160,7 +160,7 @@ export const constantsCardsData = [
             {
                 title: 'Samba',
                 description: "Como outros sambas do bloco da década de 1980, “República dos Vira-latas” faz uma sátira da realidade social-política do Brasil no cenário pós-redemocratização após 21 anos após ditadura militar no país...",
-                src: "1989 republica dos vira-latas (1).jpg",
+                src: "1989 republica dos vira-latas.jpg",
                 firstColor: "#00BE1D",
                 secondColor: "#00DE21",
                 link: '/1989/samba'
