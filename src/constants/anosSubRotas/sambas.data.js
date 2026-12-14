@@ -109,8 +109,53 @@ Entre os anos de 1987 e 1988, sucedeu-se um incidente curioso que seria referenc
                 No Suvaco do Senhor </br>
 
     `,
-
     },
+   "1989": {
+        titulo: "Desfile 1989, Ano 04 - Samba",
+        nomeSamba: "REPÚBLICA DOS VIRALATAS",
+        textoIntro: `Como outros sambas do bloco da década de 1980, “República dos Vira-latas” faz uma sátira da realidade social-política do Brasil no cenário pós-redemocratização após 21 anos após ditadura militar no país. Com referências às transformações brasileiras de retomada de regime eleitoral, casos de corrupção, desigualdades e alegorias bíblicas como críticas aos problemas existentes no Brasil, o samba enredo provoca reflexão ao mesmo tempo que entretém e embala a alegria das folias cariocas. 
+`,
+        filipeta: "1989 republica dos vira-latas.jpg",
+        youtube: "https://www.youtube.com/embed/USE86XuhPT8?si=xNiSav9u74c65T3f",
+        letra: `Foi ela a primeira tentação <br />
+        Que bebeu na minha mão <br />
+        Da fonte do pecado <br />
+        Foi ela que bancou a Madalena <br />
+        Invadiu a minha cena <br />
+        E me deixou pregado <br />
+        Fingia e eu de besta que não sabia <br />
+        Tudo o quanto acontecia <br />
+        Em dia de eleição <br />
+        Vem descendo a ladeira <br />
+        República brasileira </br>
+        Cem anos que só me dão: <br />
+        Porrada! <br />
+        <br />
+        Porrada na sola do pé do povo <br />
+        Foi quando eu vi que o Suvaco passou <br />
+        Na passarela onde o Cristo arrebentou <br />
+        Na passarela onde o Cristo arrebentou <br />
+        <br />
+        E a República? <br />
+        República dos viralatas <br />
+        Das concordatas,<br />
+        Do economês <br />
+        República do golpe baixo <br />
+        É muito escracho com a cara de vocês <br />
+        República do deixa disso <br />
+        E num banco suíço a grana engordou <br />
+        Se não melhorar eu vou <br />
+        Vender goma de mascar numa esquina de Moscou <br />
+        Se não melhorar eu vou <br />
+        Vender goma de mascar numa esquina de Moscou <br />
+        <br />
+        É tudo Zé Mané <br />
+        É tudo Zé Bundão <br />
+        O mundo é um cabaré e tá assim de cafetão (bis) <br />
+        Foi ela… <rb />
+`,
+    },
+
     "1992": {
         titulo: "Desfile 1992, Ano 07 - Samba",
         nomeSamba: "PALMAS PARA BATERIA DO SUVACO",

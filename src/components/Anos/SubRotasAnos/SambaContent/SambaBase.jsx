@@ -49,6 +49,17 @@ export default function SambaBase({ ano }) {
               <audio controls className={styles.audio}>
                 <source src={getMusic(dados.audio)} type="audio/mpeg" />
               </audio>
+            ) : dados.youtube ? (
+              <iframe
+                width="100%"
+                height="315"
+                src={dados.youtube}
+                title={dados.nomeSamba}
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                style={{ borderRadius: "8px", maxWidth: "560px" }}
+              />
             ) : (
               <p className={styles.texto}>Áudio indisponível</p>
             )}

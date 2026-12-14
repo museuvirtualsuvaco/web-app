@@ -51,6 +51,21 @@ export const desfilePorAno = {
         ],
     },
 
+    "1989": {
+        titulo: "Desfile 1989, Ano 04 - Desfile",
+        texto: ` O desfile iniciou-se às 18:30 na esquina da Rua Faro, seguindo um trajeto bastante conhecido pelos integrantes do Suvaco e os foliões que acompanham o bloco: partindo do famoso Bar Jóia, localizado na Rua Jardim Botânico, aproximadamente 500 foliões caminharam ao som do samba “República dos Vira-latas” de Lenine e Bráulio Tavares, até a Rua Lopes Quintas. Ao lado de membros do Simpatia é Quase Amor, o bloco contou com a participação de Bussunda, o rei Momo, símbolo do Simpatia, que desfilou junto do Suvaco - um sinal claro da união dos dois blocos carnavalescos cariocas. 
+        `,
+        secoes: [
+            {
+                titulo: "O DESFILE",
+                imagens: [
+                    "1989 lenine foi ela.JPG",
+                    "1989 Suvaco Joao Davi e Nelson 002.jpg",
+                    "1989 Suvaco PB BEL e XICO  ESTANDARTE.JPG",
+                ],
+            }
+        ],
+    },
 
     "1992": {
         titulo: "Desfile 1992, Ano 07 - Desfile",

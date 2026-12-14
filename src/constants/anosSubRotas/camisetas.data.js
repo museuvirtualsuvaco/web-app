@@ -20,6 +20,13 @@ export const camisetasPorAno = {
         imagem:
             "1988 camiseta.JPG",
     },
+            "1989": {
+        titulo: "Desfile 1989, Ano 04 - Camiseta",
+        texto:
+            "A camiseta de 1989 foi criada, pelo segundo ano consecutivo pelo mesmo artista, Pojucan. A nova arte traz da camiseta de 1988 a moldura azul e verde e a disposição do nome do bloco acima e abaixo da moldura. No centro, no entanto, ao invés dos traços simples que representavam o Cristo Redentor em 88, temos um braço de fisioculturista desenhado como uma fotografia, em um estilo bem diferente do anterior.",
+        imagem:
+            "1989 Pojucan (1).jpg",
+    },
     "1992": {
         titulo: "Desfile 1992, Ano 07 - Camiseta",
         texto:
