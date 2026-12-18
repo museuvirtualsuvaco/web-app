@@ -1,7 +1,10 @@
 export const equipeData = {
     coordenacao: {
         title: "Coordenação",
-        membros: ["anamaria"]
+        membros: [
+            "anamaria",
+            "gabrielCaldas"
+        ]
     },
 
     ufrj: {
@@ -12,43 +15,42 @@ export const equipeData = {
             "hugoMusso",
             "pauloMann",
             "tiagoMatias",
-            "vanessaDupheim"
+            "vanessaDupheim",
         ]
     },
 
     parceiros: {
         title: "Parceiros",
-        membros: ["carolineDeharbe", "joaoAvelleira"]
+        membros: ["joaoAvelleira"]
     },
 
     alunos: {
         title: "Alunos da UFRJ",
         membros: [
-            "carlosChagas",
-            "danielNocito",
-            "daviSouza",
             "guilhermeCappeli",
             "juliaVilela",
-            "lucasTanaka",
             "maluOmena",
-            "riquelmeFreitas",
-            "vitorVicente",
-            "mariaLuisaCostaMata",
             "rafaelOrioli",
             "yuriAltomare",
             "igorQueiroz",
-            "josephMeir",
-            "juliaLopes",
-            "leonardoFastovsky",
-            "leonardoFonseca",
-            "lucasDotto",
             "lucasPinheiro",
-            "anaLuiza",
-            "bernardoAfonso",
-            "brunoCarvalho",
-            "fernandoJose",
             "gabrielSantos",
-
+            "annaBeatrizWaldheim",
+            "eduardaSilva",
+            "emanuellaVitoria",
+            "fernandoGuerra",
+            "felipeMarques",
+            "felipeTambasco",
+            "gabrielBuchner",
+            "hugoQuintela",
+            "igorAleixo", 
+            "joaoPedroBatista",
+            "joaoVitorQuintanilha",
+            "matheusAraujo",
+            "matheusMousinho",
+            "patrickCarvalho",
+            "rayssaAlves",
+            "josephMeir",
         ]
     },
 
@@ -61,6 +63,23 @@ export const equipeData = {
             "lauraSoares",
             "mariaCarmo",
             "igorAndrade",
+            "carlosChagas",
+            "danielNocito",
+            "daviSouza",
+            "riquelmeFreitas",
+            "vitorVicente",
+            "juliaLopes",
+            "leonardoFastovsky",
+            "leonardoFonseca",
+            "lucasDotto",
+            "anaLuiza",
+            "bernardoAfonso",
+            "brunoCarvalho",
+            "fernandoJose",
+            "mauricioDelvizio",
+            "lucasTanaka",
+            "mariaLuisaCostaMata",
+            "carolineDeharbe"
         ]
     },
     agradecimentos: {
