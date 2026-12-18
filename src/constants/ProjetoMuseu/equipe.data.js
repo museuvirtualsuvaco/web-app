@@ -1,7 +1,10 @@
 export const equipeData = {
     coordenacao: {
         title: "Coordenação",
-        membros: ["anamaria"]
+        membros: [
+            "anamaria",
+            "gabrielCaldas"
+        ]
     },
 
     ufrj: {
@@ -13,13 +16,12 @@ export const equipeData = {
             "pauloMann",
             "tiagoMatias",
             "vanessaDupheim",
-            "gabrielCaldas"
         ]
     },
 
     parceiros: {
         title: "Parceiros",
-        membros: ["carolineDeharbe", "joaoAvelleira"]
+        membros: ["joaoAvelleira"]
     },
 
     alunos: {
@@ -48,6 +50,7 @@ export const equipeData = {
             "matheusMousinho",
             "patrickCarvalho",
             "rayssaAlves",
+            "josephMeir",
         ]
     },
 
@@ -65,7 +68,6 @@ export const equipeData = {
             "daviSouza",
             "riquelmeFreitas",
             "vitorVicente",
-            "josephMeir",
             "juliaLopes",
             "leonardoFastovsky",
             "leonardoFonseca",
@@ -77,6 +79,7 @@ export const equipeData = {
             "mauricioDelvizio",
             "lucasTanaka",
             "mariaLuisaCostaMata",
+            "carolineDeharbe"
         ]
     },
     agradecimentos: {
